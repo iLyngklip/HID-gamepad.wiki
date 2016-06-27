@@ -1,6 +1,6 @@
 ## Overview
 * LINK TIL MAIN
 
-## Communication
+### Communication
 * LINK til seriel kommunikation
 
