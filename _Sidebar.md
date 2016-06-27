@@ -1,6 +1,6 @@
 ### Overview
 * [Main](https://github.com/iLyngklip/HID-gamepad/wiki)
 
-### Communication
-* LINK til seriel kommunikation
+### Software
+* [Communication overview](https://github.com/iLyngklip/HID-gamepad/wiki/page2)
 
